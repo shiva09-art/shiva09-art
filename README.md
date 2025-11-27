@@ -25,8 +25,6 @@ Welcome to my GitHub! I'm an EXTC engineering student passionate about building 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=shiva09-art&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=shiva09-art&icon=0&color=0)](https://visitcount.itsvg.in)
